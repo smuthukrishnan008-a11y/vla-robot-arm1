@@ -1,0 +1,15 @@
+[project]
+name = "vla-pick-and-place"
+version = "0.1.0"
+description = "Language -> vision -> robot arm pick-and-place in PyBullet"
+requires-python = ">=3.10"
+dependencies = [
+    "pybullet",
+    "numpy",
+    "opencv-python",
+    "requests",
+]
+
+[project.optional-dependencies]
+# Step 2 upgrade: open-vocabulary detection (needs a GPU and CUDA build tools)
+dino = ["torch>=2.6", "torchvision", "transformers", "pillow"]
