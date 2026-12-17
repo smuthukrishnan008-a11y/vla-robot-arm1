@@ -127,3 +127,7 @@ python tests/run_tests.py --camera-error 0.01 -0.01 8 --wrist
 | off by 1 cm, 1 cm, 8 degrees | on | 132/132 |
 
 **Limits:** the sticky grasp is still used (it fixes a physics problem, not a sensing one). The wrist camera was tested with the colour detector only, not GroundingDINO.
+
+## Credits
+
+This project was built with reference to [Vision-Language-Action-Implementation](https://github.com/N1CKX-MU/Vision-Language-Action-Implementation) by N1CKX-MU. Simulation uses [PyBullet](https://pybullet.org); object finding uses [GroundingDINO](https://github.com/IDEA-Research/GroundingDINO) and [Ollama](https://ollama.com). Parts of the code were written with the help of an AI coding assistant (Claude).
