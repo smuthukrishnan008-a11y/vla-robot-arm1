@@ -2,6 +2,9 @@
 
 Type a sentence. A simulated Franka robot arm looks at the table, understands what you asked, and does it.
 
+![Robot arm picking a red cube and placing it in the blue bowl](demo.jpg)
+*The simulated Franka arm after placing the red cube in the blue bowl. The left panels show what the robot's camera sees.*
+
 ```
 "Pick up the red cube and place it in the blue bowl"
 "Build a tower with the red, green, yellow and pink cubes"
